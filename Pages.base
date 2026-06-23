@@ -1,0 +1,7 @@
+filters:
+  and:
+    - and:
+        - file.inFolder("BingusWiki")
+views:
+  - type: table
+    name: Таблица
